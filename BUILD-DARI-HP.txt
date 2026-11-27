@@ -1,0 +1,18 @@
+BUILD APK DARI HP ANDROID (TANPA PC)
+
+Cara paling mudah adalah memakai GitHub Actions untuk build di cloud.
+
+1. Buat akun / masuk ke https://github.com
+2. Buat repository baru, misalnya RiderRaceAndroid. Pilih Public atau Private.
+3. Di halaman repository, pilih Add file > Upload files.
+4. Ekstrak ZIP proyek ini di HP (aplikasi Files/ZArchiver), lalu unggah ISI folder RiderRaceAndroid ke repository, termasuk folder tersembunyi .github.
+   Pastikan file app/build.gradle.kts dan settings.gradle.kts berada di root repository bersama folder app.
+5. Buka tab Actions. Jika diminta, pilih "I understand my workflows, go ahead and enable them".
+6. Pilih workflow "Build Rider Race APK" > Run workflow > Run workflow.
+7. Tunggu sampai selesai (centang hijau). Buka proses workflow yang selesai, gulir ke bagian Artifacts, lalu unduh RiderRace-debug-apk.
+8. Ekstrak ZIP artifact yang diunduh. Di dalamnya ada app-debug.apk. Ketuk untuk memasang.
+
+Catatan:
+- Build berjalan di server GitHub, bukan di HP.
+- Untuk instalasi, Android mungkin meminta izin "Install unknown apps" untuk browser atau aplikasi Files.
+- Ini APK debug untuk uji coba, bukan APK release bertanda tangan untuk Play Store.
